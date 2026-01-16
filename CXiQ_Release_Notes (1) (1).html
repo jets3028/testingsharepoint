@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CXiQ Release Notes</title>
+    <style>
+        /* Dell Brand Colors */
+        :root {
+            --dell-blue: #0076CE;
+            --light-blue: #E8F4FF;
+            --dark-gray: #333333;
+            --medium-gray: #666666;
+            --light-gray: #F5F5F5;
+            --border-gray: #E0E0E0;
+        }
+
+        /* Base Styles */
+        .release-notes-container {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            color: var(--dark-gray);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        .page-header {
+            background-color: var(--dell-blue);
+            color: white;
+            padding: 30px 40px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+
+        .page-header h1 {
+            margin: 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        /* Intro Text */
+        .intro-text {
+            font-size: 16px;
+            margin-bottom: 40px;
+            color: var(--medium-gray);
+        }
+
+        /* Release Section */
+        .release-section {
+            margin-bottom: 40px;
+        }
+
+        .release-section h2 {
+            color: var(--dell-blue);
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .release-date {
+            font-style: italic;
+            color: var(--medium-gray);
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* Update Card */
+        .update-card {
+            border: 1px solid var(--border-gray);
+            border-radius: 6px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .card-header {
+            background-color: var(--light-blue);
+            padding: 20px 30px;
+            border-bottom: 1px solid var(--border-gray);
+        }
+
+        .card-header h3 {
+            margin: 0;
+            font-size: 20px;
+            color: var(--dark-gray);
+        }
+
+        .card-body {
+            padding: 20px 30px;
+            background-color: white;
+        }
+
+        .card-body p {
+            margin: 0 0 15px 0;
+        }
+
+        .card-body .whats-new {
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        /* Bullet Lists */
+        .card-body ul {
+            margin: 10px 0 15px 20px;
+            padding: 0;
+        }
+
+        .card-body li {
+            margin-bottom: 10px;
+        }
+
+        .card-body li strong {
+            color: var(--dark-gray);
+        }
+
+        /* Screenshot Placeholder */
+        .screenshot-placeholder {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--light-gray);
+            border: 1px dashed var(--border-gray);
+            margin: 20px 0;
+            color: var(--medium-gray);
+            font-style: italic;
+            border-radius: 4px;
+        }
+
+        /* Divider */
+        .divider {
+            border: none;
+            border-top: 2px solid #CCCCCC;
+            margin: 50px 0 40px 0;
+        }
+
+        /* Past Releases Section */
+        .past-releases {
+            margin-top: 40px;
+        }
+
+        .past-releases h2 {
+            color: var(--dark-gray);
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .past-releases p {
+            color: var(--medium-gray);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .past-releases ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .past-releases li {
+            padding: 8px 0;
+            font-size: 15px;
+        }
+
+        .past-releases li strong {
+            color: var(--dark-gray);
+        }
+
+        .past-releases li a {
+            color: var(--dell-blue);
+            text-decoration: none;
+        }
+
+        .past-releases li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        .footer-section {
+            background-color: var(--light-gray);
+            border-top: 1px solid var(--border-gray);
+            padding: 25px 30px;
+            text-align: center;
+            margin-top: 40px;
+            border-radius: 4px;
+        }
+
+        .footer-section p {
+            margin: 0;
+            color: var(--medium-gray);
+        }
+
+        .footer-section a {
+            color: var(--dell-blue);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .release-notes-container {
+                padding: 10px;
+            }
+
+            .page-header {
+                padding: 20px;
+            }
+
+            .page-header h1 {
+                font-size: 24px;
+            }
+
+            .card-header, .card-body {
+                padding: 15px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="release-notes-container">
+    
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>CXiQ Release Notes</h1>
+    </div>
+
+    <!-- Intro Text -->
+    <p class="intro-text">
+        Stay informed on the latest CXiQ updates, enhancements, and feature releases. Check back regularly to see what's new.
+    </p>
+
+    <!-- Current Release Section -->
+    <div class="release-section">
+        <h2>January 2026 Release</h2>
+        <p class="release-date">Release Date: January 30, 2026</p>
+
+        <!-- Update Card 1: Deal Summary Tab -->
+        <div class="update-card">
+            <div class="card-header">
+                <h3>Deal Summary Tab Enhancements</h3>
+            </div>
+            <div class="card-body">
+                <p>We've streamlined the Deal Summary Tab to make deal information clearer and easier to navigate.</p>
+                
+                <p class="whats-new">What's New:</p>
+                <ul>
+                    <li><strong>Renamed fields for clarity:</strong> "Services Opportunity" is now "Services Revenue" and "Product Opportunity" is now "Product Revenue"</li>
+                    <li><strong>Simplified view:</strong> Removed "Secured Product Revenue" and "Secured Services Revenue" fields to reduce confusion</li>
+                    <li><strong>Added Account Status field:</strong> Get better context on deal health at a glance</li>
+                    <li><strong>New Deal Value Totals table:</strong> See consolidated revenue information in one place</li>
+                    <li><strong>Updated Scorecard:</strong> Now reflects Services Revenue and Product Revenue (secured fields removed)</li>
+                </ul>
+
+                <div class="screenshot-placeholder">
+                    [Screenshot: Updated Deal Summary Tab Layout]
+                </div>
+            </div>
+        </div>
+
+        <!-- Update Card 2: Workflow Improvements -->
+        <div class="update-card">
+            <div class="card-header">
+                <h3>Deal Workflow Improvements</h3>
+            </div>
+            <div class="card-body">
+                <p>Managing deal phases just got more flexible.</p>
+                
+                <p class="whats-new">What's New:</p>
+                <ul>
+                    <li><strong>Navigate back to previous deal phases:</strong> CAEs can now use the updated checklist to return to earlier phases when needed, giving you more control over deal progression</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Update Card 3: Usability Updates -->
+        <div class="update-card">
+            <div class="card-header">
+                <h3>Usability & Field Updates</h3>
+            </div>
+            <div class="card-body">
+                <p>Small improvements that make a big difference in your daily workflow.</p>
+                
+                <p class="whats-new">What's New:</p>
+                <ul>
+                    <li><strong>Required field indicators:</strong> All required fields now display an asterisk (*) so you know exactly what's needed</li>
+                    <li><strong>Latest Status field formatting:</strong> Now supports rich text formatting (bold, bullets, hyperlinks) for clearer status updates</li>
+                    <li><strong>Add Latest Status to Deals:</strong> New feature on deal summary pages lets you quickly update status from the main view</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Update Card 4: Bug Fixes -->
+        <div class="update-card">
+            <div class="card-header">
+                <h3>Bug Fixes & Stability</h3>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li>Fixed workflow issues when defects or CLCAs are rejected or cancelled</li>
+                    <li>Resolved automatic cancellation of related items when success plans are rejected</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Divider -->
+    <hr class="divider">
+
+    <!-- Past Releases Section -->
+    <div class="past-releases">
+        <h2>Past Releases</h2>
+        <p>View previous CXiQ updates and enhancements.</p>
+        
+        <ul>
+            <li><strong>December 2025 Release</strong> - <a href="#">View details</a></li>
+            <li><strong>November 2025 Release</strong> - <a href="#">View details</a></li>
+            <li><strong>October 2025 Release</strong> - <a href="#">View details</a></li>
+        </ul>
+    </div>
+
+    <!-- Footer Section -->
+    <div class="footer-section">
+        <p>Questions about these updates? <a href="mailto:CXQtools@dell.com">Contact CXQTools</a> or reach out to your CXQ Ambassador.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
